@@ -1,0 +1,15 @@
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\bin\Debug\net10.0\Primer_Ejercicios2.exe
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\bin\Debug\net10.0\Primer_Ejercicios2.deps.json
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\bin\Debug\net10.0\Primer_Ejercicios2.runtimeconfig.json
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\bin\Debug\net10.0\Primer_Ejercicios2.dll
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\bin\Debug\net10.0\Primer_Ejercicios2.pdb
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\obj\Debug\net10.0\Primer_Ejercicios2.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\obj\Debug\net10.0\Primer_Ejercicios2.AssemblyInfoInputs.cache
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\obj\Debug\net10.0\Primer_Ejercicios2.AssemblyInfo.cs
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\obj\Debug\net10.0\Primer_Ejercicios2.csproj.CoreCompileInputs.cache
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\obj\Debug\net10.0\Primer_Ejercicios2.sourcelink.json
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\obj\Debug\net10.0\Primer_Ejercicios2.dll
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\obj\Debug\net10.0\refint\Primer_Ejercicios2.dll
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\obj\Debug\net10.0\Primer_Ejercicios2.pdb
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\obj\Debug\net10.0\Primer_Ejercicios2.genruntimeconfig.cache
+c:\Users\User\Desktop\mi-contador\Primer_Ejercicios2\obj\Debug\net10.0\ref\Primer_Ejercicios2.dll
